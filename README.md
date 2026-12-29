@@ -1,13 +1,13 @@
 <p align="center">
   <a href="https://shop.beacons.ai/aiengineeringinsider/1870f7c6-db14-49f7-85ac-30ad98c3419b">
-    <img src="docs/cover.jpg" width="340" alt="Cover of the book Cybersecurity Roadmap and Interview Handbook, 2027 Edition: an engraved pangolin on dark green">
+    <img src="docs/cover.jpg" width="340" alt="Cover of the book Cracking the Cybersecurity and AI Security Interview 2027: an engraved pangolin on dark green">
   </a>
 </p>
 
-<h1 align="center">Cybersecurity Roadmap &amp; Interview Handbook: Labs</h1>
+<h1 align="center">Cracking the Cybersecurity &amp; AI Security Interview 2027: Labs</h1>
 
 <p align="center">
-  One company, one breach, 24 small security programs, and 150 tests.<br>
+  One company, one breach, 27 small security programs, and 167 tests.<br>
   Python · Wazuh · Sigma · Zeek data · AWS policies · Kubernetes · RAG and AI agents
 </p>
 
@@ -20,7 +20,7 @@
   <a href="#if-something-fails">Help</a>
 </p>
 
-This repository has the data, programs, and tests for the book *Cybersecurity Roadmap & Interview Handbook, 2027 Edition* by AI Engineering Insider.
+This repository has the data, programs, and tests for the book *Cracking the Cybersecurity & AI Security Interview 2027* by AI Engineering Insider.
 
 The programs are short on purpose. You can read each one in a few minutes, change it, and explain it in an interview. The step-by-step guide for each lab is in the book.
 
@@ -78,7 +78,7 @@ python -m pip install cryptography pyyaml pytest "pyjwt[crypto]" requests
 python -m pytest -q code
 ```
 
-The last line should say `150 passed`.
+The last line should say `167 passed`.
 
 **5. Choose where to begin.**
 
@@ -86,6 +86,7 @@ The last line should say `150 passed`.
 | --- | --- |
 | 10 minutes | The gateway above, then change the refund limit in `gateway.py` and run its tests |
 | One evening and only a laptop | [The Tidewell case](#solve-the-tidewell-case) |
+| A free afternoon | One of the [four projects](#four-projects) |
 | A weekend and only a laptop | Lab 3 (cryptography) or Lab 16 (a small shop) |
 | A computer that can run virtual machines | Lab 2, then the labs in order |
 | Experience as an AI engineer | Labs 18 and 19 |
@@ -181,9 +182,23 @@ Each lab has the number of its chapter. The last column shows the program and th
 | --- | --- | --: | --- |
 | 21 | Assess the company against NIST CSF 2.0, and estimate the loss | 6 to 8 | [ch21](code/ch21), 3 tests |
 | 22 | Write two threat models that a pipeline can check | 8 | [ch22](code/ch22), 2 tests |
-| 24 | Publish your portfolio and practice interviews | 12 | [ch24](code/ch24), 2 tests |
+| 24 | Publish your portfolio and practice interviews | 12 | [ch24](code/ch24), 19 tests |
 
 [code/ch25](code/ch25) has five coding exercises from the interview chapter, with 5 tests.
+
+## Four projects
+
+Small projects for your portfolio. Chapter 24 of the book has the steps, and the programs are here.
+
+| Project | Run | What you learn |
+| --- | --- | --- |
+| Home lab with Kali and virtual machines | See Lab 2 | Zones, firewall rules, and a test table |
+| Password strength checker | `python code/ch24/password_check.py` | Why length matters more than symbols |
+| SIEM dashboard in Splunk | `python code/ch24/dashboard.py` | The numbers that your four Splunk panels must show |
+| Phishing email analyzer | `python code/ch24/phishing.py code/ch24/samples/invoice.eml` | Why a passed SPF check does not make an email safe |
+
+> [!NOTE]
+> The dashboard shows a part of the solution of the Tidewell case. Solve the case first.
 
 ## Run the programs
 
@@ -295,7 +310,7 @@ Did you find a mistake? [Open an issue](https://github.com/aiengineeringinsider/
 
 You can use the programs without the book. The book explains how each attack works, how to stop it, how to do each lab step by step, and how to say it in an interview.
 
-- 366 pages and 26 chapters, from networks to AI agent security
+- 391 pages and 26 chapters, from networks to AI agent security, with a topic map
 - 219 interview questions with answers, and 30 of them are full system designs
 - Guides for 23 labs, and the full solution of the Tidewell case
 - It teaches defense. It is not a penetration testing course
@@ -303,4 +318,3 @@ You can use the programs without the book. The book explains how each attack wor
 **[Get the book](https://shop.beacons.ai/aiengineeringinsider/1870f7c6-db14-49f7-85ac-30ad98c3419b)** · [Newsletter](https://aiengineeringinsider.substack.com/subscribe) · [All links](https://beacons.ai/aiengineeringinsider)
 
 This is an independent project. The companies and projects named here did not write or approve it.
-# cybersecurity-ai-security

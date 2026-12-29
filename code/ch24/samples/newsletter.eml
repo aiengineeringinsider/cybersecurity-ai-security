@@ -1,0 +1,9 @@
+From: "Tidewell News" <news@tidewell.example>
+To: ana@tidewell.example
+Subject: Lunch menu for next week
+Date: Mon, 9 Nov 2026 09:00:00 +0000
+Authentication-Results: mx.tidewell.example; spf=pass; dkim=pass header.d=tidewell.example; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<p>The menu is on the <a href="https://intranet.tidewell.example/menu">intranet page</a>.</p>
