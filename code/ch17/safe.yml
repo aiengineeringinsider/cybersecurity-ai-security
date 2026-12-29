@@ -1,0 +1,15 @@
+name: build
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      # A full commit hash cannot be moved. Take the real one from the release page.
+      - uses: actions/checkout@0123456789abcdef0123456789abcdef01234567
+      - name: Show the title
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+        run: echo "Testing $TITLE"

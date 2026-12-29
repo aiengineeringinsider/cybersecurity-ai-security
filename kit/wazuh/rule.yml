@@ -1,0 +1,18 @@
+enabled: true
+status: experimental
+level: low
+metadata:
+  title: "Shop: login failed for {{ user.name }}"
+  description: One failed login in the shop application.
+  author: Tidewell security team
+logsource:
+  product: tidewell-shop        # the title of the integration
+detection:
+  selection:
+    event.action: authentication-failure
+  condition: selection
+mitre:
+  tactic: {id: [TA0006], name: [Credential Access]}
+  technique: {id: [T1110], name: [Brute Force]}
+tags: [attack.credential-access, attack.t1110]
+falsepositives: [A customer who mistypes the password]

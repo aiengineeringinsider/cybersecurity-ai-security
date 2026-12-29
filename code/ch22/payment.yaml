@@ -1,0 +1,15 @@
+flows:
+  - {id: F1, from_zone: internet, to_zone: edge, what: card payment request}
+  - {id: F2, from_zone: edge, to_zone: core, what: approved request}
+  - {id: F3, from_zone: core, to_zone: core, what: write to the ledger}
+  - {id: F4, from_zone: processor, to_zone: edge, what: payment webhook}
+threats:
+  - {id: T1, flow: F1, stride: spoofing, likelihood: 4, impact: 4,
+     control: passkey and device binding,
+     owner: identity team, test: replay a stolen session}
+  - {id: T2, flow: F4, stride: tampering, likelihood: 3, impact: 5,
+     control: signature and timestamp check,
+     owner: payments team, test: send a changed webhook}
+  - {id: T3, flow: F2, stride: elevation, likelihood: 2, impact: 5,
+     control: authorization in the core service,
+     owner: payments team, test: ""}

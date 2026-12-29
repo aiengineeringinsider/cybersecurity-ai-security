@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Shop: 8 or more failed logins from one address in 5 minutes",
+    "group_by": "source.ip",
+    "count": null,
+    "condition": "params.failures >= 8"
+  },
+  {
+    "name": "Shop: one address or many, 20 different users with a failure in 60 minutes",
+    "group_by": "event.action",
+    "count": "user.name",
+    "condition": "params.users >= 20"
+  }
+]

@@ -1,0 +1,5 @@
+time,actor,action,detail,src
+2026-11-10T14:04:40Z,ben,mfa.device.add,phone-2,203.0.113.140
+2026-11-10T14:09:05Z,ben,mail.rule.add,move messages with 'invoice' to RSS,203.0.113.140
+2026-11-11T02:40:00Z,svc-backup,log.retention.set,SRV07: 1 day,10.10.20.59
+2026-11-12T09:41:00Z,lea,host.isolate,PC39,10.10.20.60

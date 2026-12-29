@@ -1,0 +1,17 @@
+name: decoder/tidewell-shop/0
+enabled: true
+metadata:
+  title: Tidewell shop login
+  description: Reads the login lines of the shop application.
+  author: Tidewell security team
+parse|event.original:
+  - "tidewell: login <_result> user=<user.name> src=<source.ip>"
+normalize:
+  - check: $_result == 'failed'
+    map:
+      - event.action: authentication-failure
+      - event.outcome: failure
+  - check: $_result == 'ok'
+    map:
+      - event.action: authentication-success
+      - event.outcome: success
